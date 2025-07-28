@@ -3,7 +3,7 @@
 1. Go to https://github.com/TheodoreMeyer/SimpleVoice-Geyser/releases
 
 2. Download the latest version for your platform (or whatever version you want)
-     a. -Dev versions are not recommended and are for productional use.
+     a. -Dev versions are not recommended and are NOT for productional use.
 
 3. Make sure you have Simple Voice Chat set up on your server.
      a. https://github.com/henkelmax/simple-voice-chat
