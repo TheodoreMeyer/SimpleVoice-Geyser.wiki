@@ -17,4 +17,4 @@
 ## Players using it
 for Players to connect via this, they must first join the server and use /svg pswd [password between 5 and 20 characters].
 
-NOTE: Players have up to configured amount of time to join the server after clicking join in the Web Page.
+NOTE: Players have up to configured amount of time to join the server after clicking join in the Web Page. Currently you have to wait that time to join the vc too.
