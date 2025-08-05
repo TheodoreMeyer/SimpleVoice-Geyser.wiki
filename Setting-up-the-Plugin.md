@@ -15,6 +15,8 @@
 6. Congrats! The Plugin is now ready for use!
 
 ## Players using it
-for Players to connect via this, they must first join the server and use /svg pswd [password between 5 and 20 characters].
+1. Join the server and use /svg pswd [password between 5 and 20 characters].
+
+2. They may now join the Address made (same address as server, server.port is port) to join vc.
 
 NOTE: Players have up to configured amount of time to join the server after clicking join in the Web Page. Currently you have to wait that time to join the vc too.
