@@ -10,6 +10,12 @@
 
 4. Set up the plugin configs to your liking.
 
+   a. server.port: 8080(default)- port the server will use to run the interface on.
+
+   b. debug: false(default), whether to enable more debug logging
+   
+   c. client.vctimeout: disabled by developer
+
 5. Restart the server (Do NOT use /reload)
 
 6. Congrats! The Plugin is now ready for use!
