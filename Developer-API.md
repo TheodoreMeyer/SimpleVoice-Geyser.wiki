@@ -3,6 +3,6 @@ This plugin/addon to SVG is not planning (currently) to have a large API. Instea
 
 This is due to the fact I build this as a websocket-based plugin, where anyone with the correct password/information can connect with any client to the websocket.
 
-##To Be added
+## To Be added
 - Connection types, so server admins can limit how you can connect.
 - More Websocket support for diverse client types (whether an app, a mod, or a html page thats in the server website itself, etc myserver.com/svg).
