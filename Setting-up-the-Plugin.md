@@ -27,4 +27,6 @@
 
 NOTE: Players have up to configured amount of time to join the server after clicking join in the Web Page. Currently you have to wait that time to join the vc too.
 
-NOTE: I will NOT provide the certificate required to make your connection https:// or wss://.
+NOTE: I will NOT provide the certificate required to make your connection https:// or wss://. Players connecting will automatically use http:// and ws:// for their connection.
+
+NOTE: Audio is not currently encrypted, and is planned to be changed in the future.
